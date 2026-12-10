@@ -2,6 +2,254 @@
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel>
         <item>
+            <title>VoiceScribe 0.5.11</title>
+            <sparkle:version>640</sparkle:version>
+            <sparkle:shortVersionString>0.5.11</sparkle:shortVersionString>
+            <pubDate>Thu, 10 Dec 2026 11:01:59 +0000</pubDate>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<style>
+    :root {
+      color-scheme: light dark;
+      --bg: #ffffff;
+      --surface: #f5f5f7;
+      --text: #1d1d1f;
+      --muted: #6e6e73;
+      --border: rgba(0, 0, 0, 0.1);
+      --accent: #5846e8;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #141418;
+        --surface: #1d1d24;
+        --text: #f5f5f7;
+        --muted: #a1a1aa;
+        --border: rgba(255, 255, 255, 0.12);
+        --accent: #8b7cff;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 20px 22px 32px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+      font-size: 13.5px;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    header {
+      margin-bottom: 18px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 19px;
+      font-weight: 600;
+      letter-spacing: -0.015em;
+    }
+    .intro {
+      margin: 0;
+      color: var(--muted);
+    }
+    .highlights {
+      margin: 0 0 22px;
+      padding: 14px 16px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+    .highlights h2 {
+      margin: 0 0 8px;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    section.version {
+      margin-top: 18px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+    }
+    section.version h2 {
+      margin: 0 0 8px;
+      font-size: 15px;
+      font-weight: 600;
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+    }
+    .date {
+      font-size: 12px;
+      font-weight: 400;
+      color: var(--muted);
+    }
+    h3 {
+      margin: 10px 0 4px;
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--accent);
+    }
+    ul {
+      margin: 4px 0 8px;
+      padding-left: 18px;
+    }
+    li {
+      margin: 4px 0;
+    }
+    li strong {
+      font-weight: 600;
+    }
+  </style>
+<header>
+    <h1>Welcome to VoiceScribe 0.5.11</h1>
+    <p class="intro">
+      If you're updating from 0.3.2, a lot has grown since we last shipped an update here. VoiceScribe now formats dictation as you speak, runs everyday Mac tasks with an Undo button, takes private meeting notes on your Mac, and comes with a redesigned window.
+    </p>
+  </header>
+
+  <section class="highlights" aria-label="Highlights">
+    <h2>What you'll notice first</h2>
+    <ul>
+      <li><strong>Dictation that formats itself:</strong> spoken numbers, dates, currencies, numbered lists, developer terms, whisper mode, and automatic learning from your corrections.</li>
+      <li><strong>A faster voice agent with Undo:</strong> hold Fn to manage reminders, calendar events, notes, Finder files, windows, and apps. Undoable changes run right away with a 10-second Undo ring, while sending, typing, deleting, and quitting still ask first.</li>
+      <li><strong>Answers from the web, your screen, and your past notes:</strong> search the live web with numbered sources, ask what's on your screen or get step-by-step guidance ("Walk me through it"), draft replies in context, and search your saved notes.</li>
+      <li><strong>Private on-device meeting notes:</strong> offers to take notes when a call starts, separates Me and Them without keeping audio, summarizes even long calls on your Mac, and offers one-click reminders and recap drafts afterward.</li>
+      <li><strong>Ask about calls in progress:</strong> ask the Fn agent what was just decided or said during an active call, or catch up on past calls anytime.</li>
+      <li><strong>A redesigned window and steady island:</strong> a refreshed, more polished window, tooltips on every Settings row, a fanning What's New deck, plus island text that stays clear of the camera notch and steady when hovered.</li>
+      <li><strong>Faster, clearer, and ready for macOS 14–26:</strong> quicker mic startup and Home search, Home stats showing your time bank and what VoiceScribe has learned, honest fallback to your own AI service on macOS 14 and 15, Pro licensing, and optional IT controls.</li>
+    </ul>
+  </section>
+
+  <section class="version">
+    <h2>0.5.11 <span class="date">December 10, 2026</span></h2>
+    <h3>Added</h3>
+    <ul>
+      <li><strong>Meeting summaries, follow-ups, and live Q&amp;A:</strong> calls are summarized on-device (in parts for long calls so the start isn't lost), with a one-time consent notice, Markdown export, one-click reminders, recap email drafts, and live in-call questions.</li>
+      <li><strong>Private memory recall and Home insights:</strong> ask "what did I promise?" or "brief me on Sam", review your time bank, follow-through, flow days, and "What I know about you" on Home, plus optional Pro briefings and check-ins.</li>
+      <li><strong>Pro licensing and problem reports:</strong> activate a Pro license key in Settings (with 14-day offline grace), keep crash reports local, and send redacted problem reports through your mail app without a GitHub account.</li>
+      <li><strong>Labs, MCP recipes, and IT controls:</strong> coding dispatch, inbox triage, and routines sit behind Settings › Labs; integration guides cover 10 popular tools with tokens kept in Keychain; IT admins get configuration profile controls, Azure OpenAI support, and an action audit log.</li>
+    </ul>
+    <h3>Changed</h3>
+    <ul>
+      <li><strong>Redesigned Settings window:</strong> a more polished look, an indigo glass sidebar, tooltips on every row, and a fanning What's New card deck.</li>
+      <li><strong>Fewer Confirm clicks and smarter routing:</strong> undoable edits run right away with Undo; complex agent requests route to your configured cloud model first; macOS 14 and 15 fall back cleanly to your own AI service without misleading prompts; learned corrections apply during cleanup.</li>
+      <li><strong>Faster all around:</strong> quicker mic startup, streaming reply drafts, faster screen reading and Home search, lazy-loaded meeting transcripts, and lower memory use when Settings is closed.</li>
+    </ul>
+    <h3>Fixed</h3>
+    <ul>
+      <li>Island text stays clear of the camera notch and stops flickering when hovering long answers.</li>
+      <li>Clear messages replace silent errors when hotkeys are off, cloud planning fails, or exports and reports hit a snag.</li>
+      <li>Password fields are checked before anything is read, ⌘C copies the island only when focused or hovered, and meeting reminders are added only once per item.</li>
+    </ul>
+  </section>
+
+  <section class="version">
+    <h2>0.5.10 <span class="date">November 23, 2026</span></h2>
+    <ul>
+      <li><strong>Meeting note taker:</strong> offers to take notes when a call starts, transcribes your side and theirs on your Mac without keeping audio, stops when the call ends or after 5 minutes of silence (with 5 seconds to resume), and finishes saving before quitting.</li>
+      <li><strong>Consistent result lines:</strong> every finished action ends in a warm, plain sentence ("Moved those 3 to Documents") and says plainly when an on-screen action couldn't confirm its effect.</li>
+    </ul>
+  </section>
+
+  <section class="version">
+    <h2>0.5.9 <span class="date">November 17, 2026</span></h2>
+    <ul>
+      <li><strong>Live task pill and Undo ring:</strong> the island stays compact while working, opens for results or confirmations, and shows a 10-second Undo ring (now including brightness).</li>
+      <li><strong>Drop files and meeting reminders:</strong> drop files onto the top of the screen for your next Fn command, get Join buttons a minute before calendar calls, and hover the top centre for 10 minutes after closing an answer to reopen it.</li>
+      <li><strong>Liquid Glass and notch polish:</strong> Liquid Glass styling on macOS 26, smoother island motion, step-based brightness/volume changes, and fixes for freezes and notch spacing.</li>
+    </ul>
+  </section>
+
+  <section class="version">
+    <h2>0.5.8 <span class="date">November 13, 2026</span></h2>
+    <ul>
+      <li><strong>Export history and gentle tips:</strong> export dictation history as Markdown, CSV, JSON, or plain text, and get occasional dismissible tips in the island.</li>
+      <li><strong>Reliability fixes:</strong> Esc in other apps stays ignored when idle, corrupt history files don't block dictation, outside clicks cancel confirmations cleanly, and multi-line notes and Keychain saves behave reliably.</li>
+    </ul>
+  </section>
+
+  <section class="version">
+    <h2>0.5.7 <span class="date">November 13, 2026</span></h2>
+    <ul>
+      <li><strong>Spoken code and stronger safety:</strong> speak casing and CLI flags in terminals and editors, text people or close apps by voice, and stay protected on banking sites and sensitive fields. "Let the agent read app windows" is now off by default.</li>
+      <li><strong>Fixes:</strong> undo works for notes and external-drive files, "Keep the first word" recovers after AirPods or sleep, and whispered speech isn't cut off in hands-free mode.</li>
+    </ul>
+  </section>
+
+  <section class="version">
+    <h2>0.5.6 <span class="date">November 13, 2026</span></h2>
+    <ul>
+      <li><strong>Undo, walkthroughs, and windows:</strong> say "undo that" to reverse recent edits, ask "Walk me through…" for step-by-step guidance, and move or resize windows and browser tabs by voice.</li>
+      <li><strong>Better audio and history:</strong> optional "Keep the first word" buffer for Bluetooth mics, hands-free silence auto-stop, searchable history with ⌘F, Undo last paste (within 30 seconds), per-app history exclusions, and a 20-second typing test for measured time saved.</li>
+    </ul>
+  </section>
+
+  <section class="version">
+    <h2>0.5.5 <span class="date">November 13, 2026</span></h2>
+    <ul>
+      <li><strong>On-screen agent actions and help:</strong> click buttons, fill fields, choose menu items, scroll, run multi-step plans with your cloud model, or ask "what's on my screen" and "where do I click".</li>
+      <li><strong>Safety:</strong> sending, paying, posting, and deleting always need your click; password and card fields are never read or typed into and secrets are redacted before leaving your Mac.</li>
+    </ul>
+  </section>
+
+  <section class="version">
+    <h2>0.5.4 <span class="date">November 13, 2026</span></h2>
+    <ul>
+      <li>Ask about today's calendar, reminders, notes, battery, and disk space without confirmation; open your latest download; or move, rename, trash Finder selections, quit apps, and take screenshots behind Confirm.</li>
+    </ul>
+  </section>
+
+  <section class="version">
+    <h2>0.5.3 <span class="date">November 13, 2026</span></h2>
+    <ul>
+      <li>Reschedule events, mark reminders done, append to notes, look up contacts, and draft Messages (never sends) with Confirm, plus duplicate-free event rescheduling.</li>
+    </ul>
+  </section>
+
+  <section class="version">
+    <h2>0.5.2 <span class="date">November 13, 2026</span></h2>
+    <ul>
+      <li>Confirmation and answer cards stay open until you dismiss them, dictation stops waiting on a stalled cleanup model, hotkeys recover after Accessibility changes, and corrupt files are safely set aside.</li>
+    </ul>
+  </section>
+
+  <section class="version">
+    <h2>0.5.1 <span class="date">November 8, 2026</span></h2>
+    <ul>
+      <li>Voice-taught routines, inbox triage, opening coding projects by voice, MCP tool support, and automatic vocabulary learning with privacy filters.</li>
+    </ul>
+  </section>
+
+  <section class="version">
+    <h2>0.5.0 <span class="date">November 8, 2026</span></h2>
+    <ul>
+      <li><strong>Session memory and pins:</strong> the agent remembers recent turns for 10 minutes and lets you say "remember this" to pin screen text for follow-up drafts.</li>
+      <li><strong>Personalization and onboarding:</strong> instructions, per-site writing styles, snippets, dictionary suggestions, a 10-second onboarding voice practice, and stricter terminal typing safety.</li>
+    </ul>
+  </section>
+
+  <section class="version">
+    <h2>0.4.0 <span class="date">November 8, 2026</span></h2>
+    <ul>
+      <li><strong>Smart output and Tech mode:</strong> deterministic formatting for numbers, currency, dates, lists, spoken punctuation, emails, URLs, mid-sentence corrections, and 150+ developer terms.</li>
+      <li><strong>Context-aware writing and drafts:</strong> adapts tone to email, chat, social posts, or coding tools; drafts replies in Slack, Messages, Mail, or Gmail without pressing send; answers current questions from the web with numbered sources.</li>
+      <li><strong>Learning, Whisper mode, and safety:</strong> learns repeated word corrections privately on your Mac, adds Whisper mode and a speech-only waveform, lets you rebind "paste last dictation", guards password fields and clipboard restores, caps recordings at 10 minutes, and improves VoiceOver support.</li>
+    </ul>
+  </section>
+
+  <section class="version">
+    <h2>0.3.3 <span class="date">November 7, 2026</span></h2>
+    <ul>
+      <li>Brought What's New inside the app with a VoiceScribe Pro overview page and sidebar credits indicator, and fixed a grey band under the notch island while transcribing.</li>
+    </ul>
+  </section>
+            ]]></description>
+            <enclosure url="https://github.com/pranaym20/voicescribe-releases/releases/download/v0.5.11/VoiceScribe-0.5.11.dmg" length="18968517" type="application/octet-stream" sparkle:edSignature="qOukIPs/Ev6ciFQJVDMrvB3lBijJjUirRC9Zd/NuvCy6sW+gf/o2sB+heZ2PrvLkbj/+i6wqjIIF7jrScRZfDQ==" />
+        </item>
+        <item>
             <title>VoiceScribe 0.3.2</title>
             <sparkle:version>68</sparkle:version>
             <sparkle:shortVersionString>0.3.2</sparkle:shortVersionString>
