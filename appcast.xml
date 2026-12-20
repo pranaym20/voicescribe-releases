@@ -11,34 +11,34 @@
 <p>Published as a self-signed Sparkle update. It isn't notarized yet, so a fresh download shows a Gatekeeper warning; updates from earlier versions install as usual.</p>
 <h3>Added</h3>
 <ul>
-<li>**A smoother setup.** Black glass onboarding and a permission guide dock beside System Settings.</li>
-<li>**Crash and hang reports.** Scrubbed reports stay on this Mac while the backend is pending; sharing can be switched off in Settings. A stalled app can save a report and relaunch.</li>
-<li>**Edit a pending Agent request.** Say “edit that request” before its first action, in the same app and field. The old approval is retired and the new request goes through the usual checks.</li>
-<li>**Isolated staging and Dev packages.** Staging uses its own app identity, settings, data and updater feed. Dev can be packed without installing or opening the app. Added a clean-Mac smoke checklist and offline Dodo Test preflight.</li>
+<li><strong>A smoother setup.</strong> Black glass onboarding and a permission guide dock beside System Settings.</li>
+<li><strong>Crash and hang reports.</strong> Scrubbed reports stay on this Mac while the backend is pending; sharing can be switched off in Settings. A stalled app can save a report and relaunch.</li>
+<li><strong>Edit a pending Agent request.</strong> Say “edit that request” before its first action, in the same app and field. The old approval is retired and the new request goes through the usual checks.</li>
+<li><strong>Isolated staging and Dev packages.</strong> Staging uses its own app identity, settings, data and updater feed. Dev can be packed without installing or opening the app. Added a clean-Mac smoke checklist and offline Dodo Test preflight.</li>
 </ul>
 <h3>Changed</h3>
 <ul>
-<li>**Pro is free for now.** Every Pro feature is open to everyone until paid plans launch.</li>
-<li>**A new app icon.** Indigo glass bars now appear in every build channel and on the site.</li>
-<li>**One Agent path for typing and speaking.** Typed requests can show progress before screen capture finishes. Voice requests prepare likely work while the microphone is live.</li>
-<li>**Diagnostic reports stay private.** Reports use counts rather than log messages, filter crash metadata and stay local by default. Opening a mail draft requires a configured support address. No report is sent automatically.</li>
-<li>**Updates respect your choice.** Sparkle keeps existing preferences. Release packaging and publication checks reject stale or reused feeds, incompatible builds, and updates that do not match the signed image.</li>
+<li><strong>Pro is free for now.</strong> Every Pro feature is open to everyone until paid plans launch.</li>
+<li><strong>A new app icon.</strong> Indigo glass bars now appear in every build channel and on the site.</li>
+<li><strong>One Agent path for typing and speaking.</strong> Typed requests can show progress before screen capture finishes. Voice requests prepare likely work while the microphone is live.</li>
+<li><strong>Diagnostic reports stay private.</strong> Reports use counts rather than log messages, filter crash metadata and stay local by default. Opening a mail draft requires a configured support address. No report is sent automatically.</li>
+<li><strong>Updates respect your choice.</strong> Sparkle keeps existing preferences. Release packaging and publication checks reject stale or reused feeds, incompatible builds, and updates that do not match the signed image.</li>
 </ul>
 <h3>Fixed</h3>
 <ul>
-<li>**Quick taps feel clearer.** Empty speech shows “No speech detected” instead of a transcription error; Agent skips its own windows when reading the screen.</li>
-<li>**Private Dev cleanup keeps your words.** Spoken addresses are formatted, while a chosen cleanup style can still reword your dictation.</li>
-<li>**Stop and focus changes stay safe.** Agent actions stay tied to the intended app and field. A cancelled or unverifiable action cannot quietly move on, and a failed append cannot overwrite the existing text.</li>
-<li>**Undo preserves newer edits.** Calendar changes are only undone while the affected event still matches the change VoiceScribe made.</li>
-<li>**Quoted words stay text.** An instruction inside a quote is not a second action. Reminders with no clear task or with ambiguous dates ask instead of guessing.</li>
-<li>**Reminder dates stay intact.** Explicit years and times survive parsing, including unambiguous slash dates and zero-padded morning times. Conflicting or invalid dates ask for the month by name.</li>
-<li>**Searches and reminders keep codes.** A spoken trailing “na” can be dropped without trimming an uppercase code such as `NA`.</li>
-<li>**Spoken comparisons read naturally.** “Ten x more” becomes “10x more.” Quoted, code and verbatim text stay literal.</li>
-<li>**Reference numbers keep leading zeros.** Dictate “reference number zero seven” to write “reference number 07.” Quoted and verbatim reference digits are left alone.</li>
-<li>**Dictate quotation marks.** Paired “open quote” and “close quote” (or “open/close inverted commas”) add quotation marks. An unfinished or unmatched marker stays as words.</li>
-<li>**Corrections survive a pause.** “Meet at five. No wait, six.” becomes “Meet at 6.” Distinct sentences, quotations and verbatim dictation keep their meaning.</li>
-<li>**Contextual replies stay in review.** They no longer paste into an unverified conversation. Copy-only mode still copies when it can do so safely.</li>
-<li>**More reliable hosted AI access.** Concurrent licence checks track each seat separately, revoked or expired access stops retries and responses, and invalid spend-cap settings fail closed.</li>
+<li><strong>Quick taps feel clearer.</strong> Empty speech shows “No speech detected” instead of a transcription error; Agent skips its own windows when reading the screen.</li>
+<li><strong>Private Dev cleanup keeps your words.</strong> Spoken addresses are formatted, while a chosen cleanup style can still reword your dictation.</li>
+<li><strong>Stop and focus changes stay safe.</strong> Agent actions stay tied to the intended app and field. A cancelled or unverifiable action cannot quietly move on, and a failed append cannot overwrite the existing text.</li>
+<li><strong>Undo preserves newer edits.</strong> Calendar changes are only undone while the affected event still matches the change VoiceScribe made.</li>
+<li><strong>Quoted words stay text.</strong> An instruction inside a quote is not a second action. Reminders with no clear task or with ambiguous dates ask instead of guessing.</li>
+<li><strong>Reminder dates stay intact.</strong> Explicit years and times survive parsing, including unambiguous slash dates and zero-padded morning times. Conflicting or invalid dates ask for the month by name.</li>
+<li><strong>Searches and reminders keep codes.</strong> A spoken trailing “na” can be dropped without trimming an uppercase code such as `NA`.</li>
+<li><strong>Spoken comparisons read naturally.</strong> “Ten x more” becomes “10x more.” Quoted, code and verbatim text stay literal.</li>
+<li><strong>Reference numbers keep leading zeros.</strong> Dictate “reference number zero seven” to write “reference number 07.” Quoted and verbatim reference digits are left alone.</li>
+<li><strong>Dictate quotation marks.</strong> Paired “open quote” and “close quote” (or “open/close inverted commas”) add quotation marks. An unfinished or unmatched marker stays as words.</li>
+<li><strong>Corrections survive a pause.</strong> “Meet at five. No wait, six.” becomes “Meet at 6.” Distinct sentences, quotations and verbatim dictation keep their meaning.</li>
+<li><strong>Contextual replies stay in review.</strong> They no longer paste into an unverified conversation. Copy-only mode still copies when it can do so safely.</li>
+<li><strong>More reliable hosted AI access.</strong> Concurrent licence checks track each seat separately, revoked or expired access stops retries and responses, and invalid spend-cap settings fail closed.</li>
 </ul>
 <h3>Verification</h3>
 <ul>
